@@ -29,9 +29,10 @@ Get all Bundles query
 query {
   Bundle{
     returns
-	name
-	b_allocation
-	t_allocation
+    name
+    b_allocation
+    t_allocation
+    maturity_period
   }
 }
 ```
