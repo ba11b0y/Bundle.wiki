@@ -36,3 +36,26 @@ query {
   }
 }
 ```
+Sample query for inserting a goal
+
+```
+mutation insert_Goal {
+  insert_Goal(
+    objects: [
+      {
+        _type: "car"
+        target_date: "2019-09-01"
+        amount: 1990
+      }
+    ]
+  ) {
+    returning {
+      _type
+      target_date
+      amount
+    }
+  }
+}
+
+```
+
