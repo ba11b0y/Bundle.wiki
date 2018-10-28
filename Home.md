@@ -59,3 +59,26 @@ mutation insert_Goal {
 
 ```
 
+Mutation query for custom bundle
+
+```
+mutation insert_Bundle {
+  insert_Bundle(
+    objects: [
+      {
+        b_allocation: 20
+        t_allocation: 80
+        maturity_period: 20
+        name: "custom"
+        returns: 14.0
+      }
+    ]
+  ) {
+    returning {
+      name
+    }
+  }
+}
+```
+
+
